@@ -1,5 +1,5 @@
-# Style Guide
-[Home](Home)
+# Style Guide(Home)
+[Home]
 
 [Introduction](Introduction)
 
