@@ -1,0 +1,1 @@
+Merriam-Webster’s Collegiate Dictionary, Tenth Edition. Springfield, MA: Merriam-Webster, Inc., 1994, is the preferred source.
