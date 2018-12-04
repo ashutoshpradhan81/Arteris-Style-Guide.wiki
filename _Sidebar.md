@@ -1,4 +1,4 @@
-# Arteris Documentation Style Guide
+# Style Guide
 
 ### [Home](https://github.com/ashutoshpradhan81/Arteris-Style-Guide/wiki)
 
