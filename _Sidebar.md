@@ -1,4 +1,4 @@
-# Style Guide(Home)
+# Style Guide
 [Home]
 
 [Introduction](Introduction)
