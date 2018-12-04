@@ -1,7 +1,7 @@
 # Style Guide
-[Home](https://github.com/ashutoshpradhan81/Arteris-Style-Guide/wiki)
+[Home](Home)
 
-[Introduction](https://github.com/ashutoshpradhan81/Arteris-Style-Guide/wiki/Introduction)
+[Introduction](Introduction)
 
 # References
 [Dictionaries](Dictionaries)
