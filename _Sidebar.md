@@ -1,5 +1,4 @@
-# 
-[Home]
+# [Style Guide](https://github.com/ashutoshpradhan81/Arteris-Style-Guide/wiki)
 
 [Introduction](Introduction)
 
