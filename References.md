@@ -1,0 +1,2 @@
+The Arteris Style Guide lists decisions made for all documentation created for Arteris product offerings. It supplements several standard style guides, dictionaries, and other reference material. 
+If you can’t find something in this style guide, look into the mentioned references or refer your query to the Technical Publications team.
