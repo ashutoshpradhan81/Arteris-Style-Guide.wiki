@@ -6,4 +6,4 @@
 # References
 [Dictionaries](Dictionaries)
 
-[Style Manuals](Style Manuals)
+[Style Manuals](https://github.com/ashutoshpradhan81/Arteris-Style-Guide/wiki/Style-Manuals)
